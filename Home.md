@@ -6,3 +6,4 @@ Spreadsheet copy to play around with: https://docs.google.com/spreadsheets/d/16s
 
 Possible function to find the last active row within the google spreadsheet:
 https://gist.github.com/johnwards/2701061
+Even better: https://developers.google.com/apps-script/reference/spreadsheet/sheet#getLastRow()
